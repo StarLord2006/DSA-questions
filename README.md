@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/StarLord2006/DSA-questions/tree/master/0994-rotting-oranges) |
+| [3637-trionic-array-i](https://github.com/StarLord2006/DSA-questions/tree/master/3637-trionic-array-i) |
 ## Two Pointers
 |  |
 | ------- |
