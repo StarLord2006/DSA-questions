@@ -20,12 +20,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [2685-count-the-number-of-complete-components](https://github.com/StarLord2006/DSA-questions/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/StarLord2006/DSA-questions/tree/master/0994-rotting-oranges) |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
 | [2685-count-the-number-of-complete-components](https://github.com/StarLord2006/DSA-questions/tree/master/2685-count-the-number-of-complete-components) |
 ## Matrix
@@ -45,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/StarLord2006/DSA-questions/tree/master/0994-rotting-oranges) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
