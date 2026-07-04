@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/StarLord2006/DSA-questions/tree/master/0016-3sum-closest) |
+| [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/StarLord2006/DSA-questions/tree/master/0994-rotting-oranges) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
@@ -38,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
 | [2685-count-the-number-of-complete-components](https://github.com/StarLord2006/DSA-questions/tree/master/2685-count-the-number-of-complete-components) |
 ## Graph Theory
@@ -49,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/StarLord2006/DSA-questions/tree/master/0994-rotting-oranges) |
