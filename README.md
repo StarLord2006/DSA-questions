@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
 | [0016-3sum-closest](https://github.com/StarLord2006/DSA-questions/tree/master/0016-3sum-closest) |
 ## Sorting
 |  |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 ## Hash Table
 |  |
@@ -91,5 +93,6 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
 | [0127-word-ladder](https://github.com/StarLord2006/DSA-questions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
