@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0016-3sum-closest](https://github.com/StarLord2006/DSA-questions/tree/master/0016-3sum-closest) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
+| [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
+| [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 ## Hash Table
 |  |
