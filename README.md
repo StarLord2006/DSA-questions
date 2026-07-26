@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
+| [0008-string-to-integer-atoi](https://github.com/StarLord2006/DSA-questions/tree/master/0008-string-to-integer-atoi) |
 | [0127-word-ladder](https://github.com/StarLord2006/DSA-questions/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
 ## Binary Search
