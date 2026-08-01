@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/StarLord2006/DSA-questions/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0213-house-robber-ii) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/StarLord2006/DSA-questions/tree/master/0008-string-to-integer-atoi) |
+| [0022-generate-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0022-generate-parentheses) |
 | [0127-word-ladder](https://github.com/StarLord2006/DSA-questions/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0022-generate-parentheses) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
