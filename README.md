@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0213-house-robber-ii) |
+| [0216-combination-sum-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0216-combination-sum-iii) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/StarLord2006/DSA-questions/tree/master/0994-rotting-oranges) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0039-combination-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/StarLord2006/DSA-questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0216-combination-sum-iii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
