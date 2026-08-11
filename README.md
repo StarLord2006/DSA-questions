@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0039-combination-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0039-combination-sum) |
 | [0056-merge-intervals](https://github.com/StarLord2006/DSA-questions/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/StarLord2006/DSA-questions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
@@ -146,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0008-string-to-integer-atoi](https://github.com/StarLord2006/DSA-questions/tree/master/0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/StarLord2006/DSA-questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
 | [0127-word-ladder](https://github.com/StarLord2006/DSA-questions/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/StarLord2006/DSA-questions/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
@@ -190,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0022-generate-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/StarLord2006/DSA-questions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/StarLord2006/DSA-questions/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0216-combination-sum-iii) |
