@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0131-palindrome-partitioning](https://github.com/StarLord2006/DSA-questions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
 | [1544-make-the-string-great](https://github.com/StarLord2006/DSA-questions/tree/master/1544-make-the-string-great) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Binary Search
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0050-powx-n](https://github.com/StarLord2006/DSA-questions/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/StarLord2006/DSA-questions/tree/master/0070-climbing-stairs) |
+| [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
 | [1922-count-good-numbers](https://github.com/StarLord2006/DSA-questions/tree/master/1922-count-good-numbers) |
 | [2965-find-missing-and-repeated-values](https://github.com/StarLord2006/DSA-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Memoization
@@ -251,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
