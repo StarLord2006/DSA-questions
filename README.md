@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
+| [0134-gas-station](https://github.com/StarLord2006/DSA-questions/tree/master/0134-gas-station) |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/StarLord2006/DSA-questions/tree/master/0134-gas-station) |
 | [0846-hand-of-straights](https://github.com/StarLord2006/DSA-questions/tree/master/0846-hand-of-straights) |
 ## Stack
 |  |
