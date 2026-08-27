@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0016-3sum-closest](https://github.com/StarLord2006/DSA-questions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/StarLord2006/DSA-questions/tree/master/0018-4sum) |
 | [0039-combination-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/StarLord2006/DSA-questions/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/StarLord2006/DSA-questions/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/StarLord2006/DSA-questions/tree/master/0078-subsets) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0015-3sum](https://github.com/StarLord2006/DSA-questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/StarLord2006/DSA-questions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/StarLord2006/DSA-questions/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/StarLord2006/DSA-questions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 ## Sorting
 |  |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/StarLord2006/DSA-questions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/StarLord2006/DSA-questions/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/StarLord2006/DSA-questions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
@@ -251,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/StarLord2006/DSA-questions/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0503-next-greater-element-ii) |
@@ -274,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
