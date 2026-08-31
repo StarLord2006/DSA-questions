@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/StarLord2006/DSA-questions/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/StarLord2006/DSA-questions/tree/master/0206-reverse-linked-list) |
 | [1922-count-good-numbers](https://github.com/StarLord2006/DSA-questions/tree/master/1922-count-good-numbers) |
 ## Backtracking
 |  |
@@ -295,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0503-next-greater-element-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/StarLord2006/DSA-questions/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/StarLord2006/DSA-questions/tree/master/2104-sum-of-subarray-ranges) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/StarLord2006/DSA-questions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
