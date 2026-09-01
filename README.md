@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0056-merge-intervals](https://github.com/StarLord2006/DSA-questions/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/StarLord2006/DSA-questions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
+| [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/StarLord2006/DSA-questions/tree/master/0134-gas-station) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0020-valid-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/StarLord2006/DSA-questions/tree/master/0155-min-stack) |
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0503-next-greater-element-ii) |
@@ -300,4 +303,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/StarLord2006/DSA-questions/tree/master/0206-reverse-linked-list) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
