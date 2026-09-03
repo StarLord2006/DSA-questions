@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0078-subsets](https://github.com/StarLord2006/DSA-questions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/StarLord2006/DSA-questions/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/StarLord2006/DSA-questions/tree/master/0134-gas-station) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0079-word-search](https://github.com/StarLord2006/DSA-questions/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/StarLord2006/DSA-questions/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0022-generate-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/StarLord2006/DSA-questions/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/StarLord2006/DSA-questions/tree/master/0085-maximal-rectangle) |
 | [0131-palindrome-partitioning](https://github.com/StarLord2006/DSA-questions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
@@ -266,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/StarLord2006/DSA-questions/tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/StarLord2006/DSA-questions/tree/master/0155-min-stack) |
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
@@ -296,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/StarLord2006/DSA-questions/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0503-next-greater-element-ii) |
