@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0216-combination-sum-iii) |
+| [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
 | [0403-frog-jump](https://github.com/StarLord2006/DSA-questions/tree/master/0403-frog-jump) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0503-next-greater-element-ii) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
 | [0743-network-delay-time](https://github.com/StarLord2006/DSA-questions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/StarLord2006/DSA-questions/tree/master/1631-path-with-minimum-effort) |
@@ -314,4 +316,17 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/StarLord2006/DSA-questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
