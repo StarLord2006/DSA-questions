@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/StarLord2006/DSA-questions/tree/master/0907-sum-of-subarray-minimums) |
+| [0940-distinct-subsequences-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0940-distinct-subsequences-ii) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/StarLord2006/DSA-questions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Hash Table
 |  |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
+| [0940-distinct-subsequences-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0940-distinct-subsequences-ii) |
 | [1544-make-the-string-great](https://github.com/StarLord2006/DSA-questions/tree/master/1544-make-the-string-great) |
 | [1927-sum-game](https://github.com/StarLord2006/DSA-questions/tree/master/1927-sum-game) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
