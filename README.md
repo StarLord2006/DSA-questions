@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1922-count-good-numbers](https://github.com/StarLord2006/DSA-questions/tree/master/1922-count-good-numbers) |
 | [1927-sum-game](https://github.com/StarLord2006/DSA-questions/tree/master/1927-sum-game) |
 | [2965-find-missing-and-repeated-values](https://github.com/StarLord2006/DSA-questions/tree/master/2965-find-missing-and-repeated-values) |
+| [3870-count-commas-in-range](https://github.com/StarLord2006/DSA-questions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/StarLord2006/DSA-questions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Memoization
 |  |
