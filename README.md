@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0216-combination-sum-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
 | [0403-frog-jump](https://github.com/StarLord2006/DSA-questions/tree/master/0403-frog-jump) |
+| [0494-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0213-house-robber-ii) |
 | [0403-frog-jump](https://github.com/StarLord2006/DSA-questions/tree/master/0403-frog-jump) |
+| [0494-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/StarLord2006/DSA-questions/tree/master/0907-sum-of-subarray-minimums) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/StarLord2006/DSA-questions/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0216-combination-sum-iii) |
+| [0494-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0494-target-sum) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
@@ -364,4 +367,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/StarLord2006/DSA-questions/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
