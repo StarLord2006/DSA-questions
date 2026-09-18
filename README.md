@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0455-assign-cookies](https://github.com/StarLord2006/DSA-questions/tree/master/0455-assign-cookies) |
 | [0846-hand-of-straights](https://github.com/StarLord2006/DSA-questions/tree/master/0846-hand-of-straights) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/StarLord2006/DSA-questions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/StarLord2006/DSA-questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/StarLord2006/DSA-questions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Depth-First Search
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0846-hand-of-straights](https://github.com/StarLord2006/DSA-questions/tree/master/0846-hand-of-straights) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2965-find-missing-and-repeated-values](https://github.com/StarLord2006/DSA-questions/tree/master/2965-find-missing-and-repeated-values) |
 ## String
 |  |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
 | [0940-distinct-subsequences-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0940-distinct-subsequences-ii) |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1544-make-the-string-great](https://github.com/StarLord2006/DSA-questions/tree/master/1544-make-the-string-great) |
 | [1927-sum-game](https://github.com/StarLord2006/DSA-questions/tree/master/1927-sum-game) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -314,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/StarLord2006/DSA-questions/tree/master/0455-assign-cookies) |
 | [0846-hand-of-straights](https://github.com/StarLord2006/DSA-questions/tree/master/0846-hand-of-straights) |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1927-sum-game](https://github.com/StarLord2006/DSA-questions/tree/master/1927-sum-game) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Stack
