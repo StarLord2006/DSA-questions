@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0518-coin-change-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0646-maximum-length-of-pair-chain](https://github.com/StarLord2006/DSA-questions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/StarLord2006/DSA-questions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/StarLord2006/DSA-questions/tree/master/0735-asteroid-collision) |
 | [0835-image-overlap](https://github.com/StarLord2006/DSA-questions/tree/master/0835-image-overlap) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0583-delete-operation-for-two-strings](https://github.com/StarLord2006/DSA-questions/tree/master/0583-delete-operation-for-two-strings) |
 | [0646-maximum-length-of-pair-chain](https://github.com/StarLord2006/DSA-questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/StarLord2006/DSA-questions/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/StarLord2006/DSA-questions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/StarLord2006/DSA-questions/tree/master/0907-sum-of-subarray-minimums) |
 | [0940-distinct-subsequences-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0940-distinct-subsequences-ii) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0455-assign-cookies](https://github.com/StarLord2006/DSA-questions/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/StarLord2006/DSA-questions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/StarLord2006/DSA-questions/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/StarLord2006/DSA-questions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0846-hand-of-straights](https://github.com/StarLord2006/DSA-questions/tree/master/0846-hand-of-straights) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1927-sum-game](https://github.com/StarLord2006/DSA-questions/tree/master/1927-sum-game) |
