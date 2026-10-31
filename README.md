@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0017-letter-combinations-of-a-phone-number](https://github.com/StarLord2006/DSA-questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0127-word-ladder](https://github.com/StarLord2006/DSA-questions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0846-hand-of-straights](https://github.com/StarLord2006/DSA-questions/tree/master/0846-hand-of-straights) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0127-word-ladder](https://github.com/StarLord2006/DSA-questions/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/StarLord2006/DSA-questions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0208-implement-trie-prefix-tree) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -437,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/StarLord2006/DSA-questions/tree/master/0155-min-stack) |
+| [0208-implement-trie-prefix-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0208-implement-trie-prefix-tree) |
 | [0901-online-stock-span](https://github.com/StarLord2006/DSA-questions/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
