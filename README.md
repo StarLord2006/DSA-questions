@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0322-coin-change](https://github.com/StarLord2006/DSA-questions/tree/master/0322-coin-change) |
 | [0403-frog-jump](https://github.com/StarLord2006/DSA-questions/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0416-partition-equal-subset-sum) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/StarLord2006/DSA-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/StarLord2006/DSA-questions/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0062-unique-paths](https://github.com/StarLord2006/DSA-questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/StarLord2006/DSA-questions/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/StarLord2006/DSA-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/StarLord2006/DSA-questions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/StarLord2006/DSA-questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/StarLord2006/DSA-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
