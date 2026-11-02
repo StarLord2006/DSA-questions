@@ -1,13 +1,16 @@
 class Solution {
     public int minMoves2(int[] nums) {
-        int moves=0;
-        Arrays.sort(nums);
-        int mid=nums[nums.length/2];
-        for(int i=0;i<nums.length;i++){
-            if(i==nums.length/2) continue;
-            moves+=Math.abs(nums[i]-mid);
-        }
-        return moves;
 
+        Arrays.sort(nums);
+        int x=nums.length/2;
+        int mid=nums[x];
+
+        int res=0;
+        for (int i=0;i<nums.length;i++){
+            res+=Math.abs(mid-nums[i]);
+        }
+        return res;
+
+        
     }
 }
