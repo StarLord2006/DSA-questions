@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/StarLord2006/DSA-questions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/StarLord2006/DSA-questions/tree/master/0134-gas-station) |
+| [0137-single-number-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/StarLord2006/DSA-questions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0078-subsets](https://github.com/StarLord2006/DSA-questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0090-subsets-ii) |
+| [0137-single-number-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/StarLord2006/DSA-questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/StarLord2006/DSA-questions/tree/master/0231-power-of-two) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/StarLord2006/DSA-questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
