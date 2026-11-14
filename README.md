@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0200-number-of-islands](https://github.com/StarLord2006/DSA-questions/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0216-combination-sum-iii) |
+| [0238-product-of-array-except-self](https://github.com/StarLord2006/DSA-questions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0260-single-number-iii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/StarLord2006/DSA-questions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -538,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/StarLord2006/DSA-questions/tree/master/0238-product-of-array-except-self) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/StarLord2006/DSA-questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/StarLord2006/DSA-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/StarLord2006/DSA-questions/tree/master/3364-minimum-positive-sum-subarray) |
