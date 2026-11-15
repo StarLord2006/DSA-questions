@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0238-product-of-array-except-self](https://github.com/StarLord2006/DSA-questions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/StarLord2006/DSA-questions/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/StarLord2006/DSA-questions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/StarLord2006/DSA-questions/tree/master/0322-coin-change) |
 | [0403-frog-jump](https://github.com/StarLord2006/DSA-questions/tree/master/0403-frog-jump) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0056-merge-intervals](https://github.com/StarLord2006/DSA-questions/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/StarLord2006/DSA-questions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/StarLord2006/DSA-questions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/StarLord2006/DSA-questions/tree/master/0646-maximum-length-of-pair-chain) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/StarLord2006/DSA-questions/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/StarLord2006/DSA-questions/tree/master/0496-next-greater-element-i) |
 | [0846-hand-of-straights](https://github.com/StarLord2006/DSA-questions/tree/master/0846-hand-of-straights) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/StarLord2006/DSA-questions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1631-path-with-minimum-effort](https://github.com/StarLord2006/DSA-questions/tree/master/1631-path-with-minimum-effort) |
@@ -361,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0062-unique-paths](https://github.com/StarLord2006/DSA-questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/StarLord2006/DSA-questions/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/StarLord2006/DSA-questions/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/StarLord2006/DSA-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -415,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0191-number-of-1-bits](https://github.com/StarLord2006/DSA-questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/StarLord2006/DSA-questions/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/StarLord2006/DSA-questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/StarLord2006/DSA-questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
