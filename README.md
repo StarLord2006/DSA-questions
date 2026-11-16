@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0018-4sum](https://github.com/StarLord2006/DSA-questions/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/StarLord2006/DSA-questions/tree/master/0042-trapping-rain-water) |
 | [0455-assign-cookies](https://github.com/StarLord2006/DSA-questions/tree/master/0455-assign-cookies) |
+| [0647-palindromic-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/0647-palindromic-substrings) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/StarLord2006/DSA-questions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/StarLord2006/DSA-questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/StarLord2006/DSA-questions/tree/master/0583-delete-operation-for-two-strings) |
 | [0646-maximum-length-of-pair-chain](https://github.com/StarLord2006/DSA-questions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0647-palindromic-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/StarLord2006/DSA-questions/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/StarLord2006/DSA-questions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
 | [0516-longest-palindromic-subsequence](https://github.com/StarLord2006/DSA-questions/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/StarLord2006/DSA-questions/tree/master/0583-delete-operation-for-two-strings) |
+| [0647-palindromic-substrings](https://github.com/StarLord2006/DSA-questions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/StarLord2006/DSA-questions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/StarLord2006/DSA-questions/tree/master/0856-score-of-parentheses) |
 | [0940-distinct-subsequences-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0940-distinct-subsequences-ii) |
