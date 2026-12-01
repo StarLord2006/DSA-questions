@@ -371,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/StarLord2006/DSA-questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/StarLord2006/DSA-questions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1631-path-with-minimum-effort](https://github.com/StarLord2006/DSA-questions/tree/master/1631-path-with-minimum-effort) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0523-continuous-subarray-sum) |
 | [0836-rectangle-overlap](https://github.com/StarLord2006/DSA-questions/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/StarLord2006/DSA-questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/StarLord2006/DSA-questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/StarLord2006/DSA-questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -609,6 +611,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/StarLord2006/DSA-questions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/StarLord2006/DSA-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/StarLord2006/DSA-questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Knapsack Problem
@@ -720,5 +723,22 @@ A collection of LeetCode questions to ace the coding interview!
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/StarLord2006/DSA-questions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
