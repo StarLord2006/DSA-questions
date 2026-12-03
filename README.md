@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0802-find-eventual-safe-states](https://github.com/StarLord2006/DSA-questions/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/StarLord2006/DSA-questions/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/StarLord2006/DSA-questions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/StarLord2006/DSA-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/StarLord2006/DSA-questions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/StarLord2006/DSA-questions/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/StarLord2006/DSA-questions/tree/master/1631-path-with-minimum-effort) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1020-number-of-enclaves](https://github.com/StarLord2006/DSA-questions/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/StarLord2006/DSA-questions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/StarLord2006/DSA-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/StarLord2006/DSA-questions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/StarLord2006/DSA-questions/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/StarLord2006/DSA-questions/tree/master/1631-path-with-minimum-effort) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0743-network-delay-time](https://github.com/StarLord2006/DSA-questions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/StarLord2006/DSA-questions/tree/master/0802-find-eventual-safe-states) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/StarLord2006/DSA-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/StarLord2006/DSA-questions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2685-count-the-number-of-complete-components](https://github.com/StarLord2006/DSA-questions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/StarLord2006/DSA-questions/tree/master/3310-remove-methods-from-project) |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/StarLord2006/DSA-questions/tree/master/0802-find-eventual-safe-states) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/StarLord2006/DSA-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/StarLord2006/DSA-questions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Dynamic Programming
 |  |
@@ -750,4 +754,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/StarLord2006/DSA-questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
