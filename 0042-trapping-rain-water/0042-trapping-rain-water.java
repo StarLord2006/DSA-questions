@@ -1,29 +1,27 @@
 class Solution {
-    public int trap(int[] height) {
-        int left=0;
-        int right=height.length-1;
+    public int trap(int[] h) {
         int lmax=0;
-        int rmax=0;
-        int ans=0;
-        while(left<=right){
-            if(height[left]<=height[right]){
-
-                if(height[left]>lmax){
-                    lmax=height[left];
+        int rmax=0,l=0,r=h.length-1,ans=0;
+        while(l<r){
+            if(h[l]<=h[r]){
+                if(h[l]<=lmax){
+                    ans+=lmax-h[l];
                 }
                 else{
-                    ans+=lmax-height[left];
+                    lmax=h[l];
+
                 }
-                left++;
+                l++;
+            
             }
             else{
-                if(height[right]>rmax){
-                    rmax=height[right];
+                if(h[r]<=rmax){
+                    ans+=rmax-h[r];
                 }
                 else{
-                    ans+=rmax-height[right];
+                    rmax=h[r];
                 }
-                right--;
+                r--;
             }
 
         }
