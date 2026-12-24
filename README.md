@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/StarLord2006/DSA-questions/tree/master/0743-network-delay-time) |
@@ -734,6 +735,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/StarLord2006/DSA-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/StarLord2006/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/StarLord2006/DSA-questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -746,6 +748,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/StarLord2006/DSA-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -821,4 +824,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/StarLord2006/DSA-questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
