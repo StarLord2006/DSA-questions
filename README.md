@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/StarLord2006/DSA-questions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0322-coin-change](https://github.com/StarLord2006/DSA-questions/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/StarLord2006/DSA-questions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/StarLord2006/DSA-questions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/StarLord2006/DSA-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/StarLord2006/DSA-questions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/StarLord2006/DSA-questions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -510,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0231-power-of-two](https://github.com/StarLord2006/DSA-questions/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/StarLord2006/DSA-questions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/StarLord2006/DSA-questions/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0672-bulb-switcher-ii) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/StarLord2006/DSA-questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/StarLord2006/DSA-questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/StarLord2006/DSA-questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
