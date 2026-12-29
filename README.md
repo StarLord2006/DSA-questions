@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0210-course-schedule-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
 | [0672-bulb-switcher-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/StarLord2006/DSA-questions/tree/master/0733-flood-fill) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0207-course-schedule](https://github.com/StarLord2006/DSA-questions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/StarLord2006/DSA-questions/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/StarLord2006/DSA-questions/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/StarLord2006/DSA-questions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/StarLord2006/DSA-questions/tree/master/0547-number-of-provinces) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0139-word-break](https://github.com/StarLord2006/DSA-questions/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/StarLord2006/DSA-questions/tree/master/0242-valid-anagram) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/StarLord2006/DSA-questions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/StarLord2006/DSA-questions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/StarLord2006/DSA-questions/tree/master/0424-longest-repeating-character-replacement) |
@@ -586,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0155-min-stack](https://github.com/StarLord2006/DSA-questions/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0208-implement-trie-prefix-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0901-online-stock-span](https://github.com/StarLord2006/DSA-questions/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/StarLord2006/DSA-questions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Bracket Sequences
@@ -753,6 +757,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0124-binary-tree-maximum-path-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/StarLord2006/DSA-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/StarLord2006/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/StarLord2006/DSA-questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -768,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0124-binary-tree-maximum-path-sum](https://github.com/StarLord2006/DSA-questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0226-invert-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/StarLord2006/DSA-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/StarLord2006/DSA-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
